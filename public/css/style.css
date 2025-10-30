@@ -1,0 +1,11 @@
+body { font-family: Arial, Helvetica, sans-serif; margin: 20px; }
+.container { max-width: 900px; margin: 0 auto; }
+h1 { margin-bottom: 0 }
+.note { color: #666; margin-top: 4px }
+.controls { margin: 12px 0 }
+.controls button { margin-right: 8px }
+.status { margin: 8px 0 }
+.status .cached { color: #2c7; font-weight: bold }
+.metrics { width: 100%; border-collapse: collapse; margin-top: 12px }
+.metrics th, .metrics td { border: 1px solid #ddd; padding: 8px }
+.debug { margin-top: 12px; background: #f9f9f9; padding: 8px; border: 1px solid #eee }
